@@ -1,0 +1,29 @@
+# Virtual environment
+venv/
+.venv/
+ENV/
+env/
+
+# Environment variables (contains private API keys)
+.env
+.env.*
+!.env.example
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Streamlit config/cache/secrets
+.streamlit/secrets.toml
+.streamlit/
+
+# Local uploaded data (keep demo dataset)
+*.csv
+*.xlsx
+!sample_data/superstore.csv
